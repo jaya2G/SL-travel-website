@@ -1,0 +1,5 @@
+/* CSS Modules or specific component styles can go here, global reset is in index.css */
+.app-container {
+  width: 100%;
+  overflow: hidden;
+}
