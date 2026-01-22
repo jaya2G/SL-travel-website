@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 
+html {
+  scroll-behavior: smooth;
+}
+
 :root {
   --color-deep-ocean: #0A1F33;
   --color-coconut-white: #FAFAF7;
@@ -7,7 +11,7 @@
   --color-sand-gold: #C9A24D;
   --color-charcoal-black: #111111;
   --color-glass: rgba(255, 255, 255, 0.1);
-  
+
   --font-heading: 'Playfair Display', serif;
   --font-body: 'Inter', sans-serif;
 }
@@ -26,7 +30,12 @@ body {
   overflow-x: hidden;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
   font-weight: 600;
 }

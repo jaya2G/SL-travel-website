@@ -32,18 +32,25 @@ const Navigation = () => {
             </div>
 
             <div style={{ display: 'flex', gap: '2rem', fontSize: '0.9rem', fontWeight: 500 }}>
-                {['Destinations', 'Experiences', 'Stays', 'Journal'].map((item) => (
-                    <a key={item} href="#" style={{ textTransform: 'uppercase', letterSpacing: '0.05em' }}>{item}</a>
+                {[
+                    { name: 'Destinations', link: '#destinations' },
+                    { name: 'Experiences', link: '#experiences' },
+                    { name: 'Stays', link: '#stays' },
+                    { name: 'Gallery', link: '#gallery' }
+                ].map((item) => (
+                    <a key={item.name} href={item.link} style={{ textTransform: 'uppercase', letterSpacing: '0.05em' }}>{item.name}</a>
                 ))}
             </div>
 
-            <button style={{
-                padding: '0.8rem 2rem',
-                background: 'var(--color-sand-gold)',
-                color: 'var(--color-deep-ocean)',
-                fontWeight: 600,
-                borderRadius: '50px'
-            }}>
+            <button
+                onClick={() => document.getElementById('cta').scrollIntoView({ behavior: 'smooth' })}
+                style={{
+                    padding: '0.8rem 2rem',
+                    background: 'var(--color-sand-gold)',
+                    color: 'var(--color-deep-ocean)',
+                    fontWeight: 600,
+                    borderRadius: '50px'
+                }}>
                 Plan My Trip
             </button>
         </motion.nav>

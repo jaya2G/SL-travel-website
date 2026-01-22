@@ -1,32 +1,25 @@
-import { useEffect } from 'react'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import './App.css'
-import Hero from './components/Hero'
-import Destinations from './components/Destinations'
-import Experiences from './components/Experiences'
-import LuxuryStays from './components/LuxuryStays'
 import Navigation from './components/Navigation'
 import Footer from './components/Footer'
 import Chatbot from './components/Chatbot'
-import Gallery from './components/Gallery'
-import Map3D from './components/Map3D'
-import Testimonials from './components/Testimonials'
-import CallToAction from './components/CallToAction'
+import Home from './pages/Home'
+import DestinationDetail from './pages/DestinationDetail'
+
 
 function App() {
   return (
-    <div className="app-container">
-      <Navigation />
-      <Hero />
-      <Map3D />
-      <Destinations />
-      <Experiences />
-      <LuxuryStays />
-      <Gallery />
-      <Testimonials />
-      <CallToAction />
-      <Footer />
-      <Chatbot />
-    </div>
+    <Router>
+      <div className="app-container">
+        <Navigation />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/destination/:id" element={<DestinationDetail />} />
+        </Routes>
+        <Footer />
+        <Chatbot />
+      </div>
+    </Router>
   )
 }
 
